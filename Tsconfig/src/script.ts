@@ -20,7 +20,24 @@ const t = think[0];
 
 //  Object literals
 
+let user: { firstName: string; age: number; id: number } = {
+  firstName: "Md Shakibul Islam",
+  age: 20,
+  id: 1,
+};
 
-
+user.firstName = "Shakibul";
+user.id = 1234;
 
 // type inference width Object literal
+
+const person = {
+  name: "luigi",
+  score: 20202,
+  is2026: true,
+};
+
+person.name = "Browser";
+person.score = 2026;
+person.is2026 = false;
+
